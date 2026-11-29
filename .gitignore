@@ -1,0 +1,24 @@
+# Môi trường Python (tạo lại bằng: python -m venv .venv && pip install -r requirements.txt)
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Embedding GloVe (tải lại bằng: python run.py emb)
+embeddings/
+
+# File tạm / chạy thử
+outputs/cache/
+outputs_resplit/cache/
+outputs_smoke/
+STOP
+*.part
+
+# File nén và tài liệu nội bộ của nhóm
+results_to_send.zip
+tf_runs.zip
+OnTap_BaoVe_NER_Q1.docx
+~$*.docx
+
+# Báo cáo Word (không đưa lên GitHub)
+*.docx
